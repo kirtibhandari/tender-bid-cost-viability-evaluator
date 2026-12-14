@@ -1,5 +1,7 @@
 ## UAE Public Procurement: Automated Tender &amp; Financial Bid Evaluation Model 
 
+![Automated Technical &amp; Financial Tender Evaluation Dashboard](tender\_dashboard\_preview.png)
+
 ![Executive Summary Preview](executive\_summary.png) 
 
 ## Executive Business Context 
