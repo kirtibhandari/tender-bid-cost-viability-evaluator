@@ -1,0 +1,6 @@
+Vendor_Name,Technical_Score,Base_Bid_AED,Bid_Variance_Pct,Cost_Realism_Score,Financial_Terms_Score,Total_Financial_Score,Combined_Score,Tender_Rank,Cost_Viability_Status
+DP World Commercial Logistics,98.0,4950000,-0.01,47.5,48.0,95.5,96.75,1,VIABLE & APPROVED
+Al Futtaim Supply Logistics,92.0,4850000,-0.03,46.5,45.0,91.5,91.75,2,VIABLE & APPROVED
+Emirates Cargo & Warehousing,83.0,5100000,0.02,49.2,46.0,95.2,89.1,3,VIABLE & APPROVED
+Apex Global Logistics UAE,87.0,4750000,-0.05,45.5,44.0,89.5,88.25,4,VIABLE & APPROVED
+Gulf Pioneer Freight Co,67.0,3600000,-0.28,15.0,25.0,40.0,53.5,5,PREDATORY / NON-VIABLE
